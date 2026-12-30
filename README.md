@@ -1,3 +1,8 @@
+## AI Text Analyzer
+
+A beginner-friendly Python project that analyzes text
+counts words, characters, and sentences.
+
 # AI-Experiment-Lab
 
 Welcome to my AI Experiment Lab!
