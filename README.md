@@ -1,16 +1,16 @@
-#AI-Experiment-Lab
+# AI-Experiment-Lab
 
 Welcome to my AI Experiment Lab!
 
 This is my personal space for exploring artificial intelligence, experimenting with emerging technologies, and developing practical automation solutions.
 
-##About Me
+## About Me
 
 I'm passionate about technology, artificial intelligence, and discovering how innovative tools can solve real-world problems.
 
 I'm continuously learning, experimenting, and developing my technical skills through practical projects.
 
-##Areas of Interest
+## Areas of Interest
 
 - Artificial Intelligence
 - AI-powered tools and applications
@@ -19,7 +19,7 @@ I'm continuously learning, experimenting, and developing my technical skills thr
 - APIs and Integrations
 - Open-Source Technology
 
-##What You'll Find Here
+## What You'll Find Here
 
 - AI experiments and discoveries
 - Practical automation projects
@@ -27,7 +27,7 @@ I'm continuously learning, experimenting, and developing my technical skills thr
 - Useful technology resources
 - Documentation and learning notes
 
-##My Goals
+## My Goals
 
 - Learn by building real projects.
 - Explore emerging AI technologies.
@@ -35,7 +35,7 @@ I'm continuously learning, experimenting, and developing my technical skills thr
 - Improve my programming skills.
 - Contribute to the open-source community.
 
-##Current Status
+## Current Status
 
 This repository is a work in progress. New experiments and projects will be added as I continue learning.
 
