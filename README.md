@@ -1,19 +1,19 @@
+# AI-Experiment-Lab
+
+Welcome to my AI Experiment Lab!
+
+This is my personal space to explore artificial intelligence, experiment with emerging technologies, and develop practical automation solutions.
+
 ## AI Text Analyzer
 
 A beginner-friendly Python project that analyzes text
 counts words, characters, and sentences.
 
-# AI-Experiment-Lab
-
-Welcome to my AI Experiment Lab!
-
-This is my personal space for exploring artificial intelligence, experimenting with emerging technologies, and developing practical automation solutions.
-
 ## About Me
 
 I'm passionate about technology, artificial intelligence, and discovering how innovative tools can solve real-world problems.
 
-I'm continuously learning, experimenting, and developing my technical skills through practical projects.
+I continuously learn, experiment, and build my technical skills through practical projects.
 
 ## Areas of Interest
 
