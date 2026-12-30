@@ -6,8 +6,7 @@ This is my personal space to explore artificial intelligence, experiment with em
 
 ## AI Text Analyzer
 
-A beginner-friendly Python project that analyzes text
-counts words, characters, and sentences.
+A beginner-friendly Python project that analyzes text by counting words, characters, and sentences.
 
 ## About Me
 
